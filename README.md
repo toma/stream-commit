@@ -4,6 +4,12 @@ Retry an async stream **until the first output your user can see or hear**. If a
 
 ## Install
 
+Install from GitHub with **Bun** or **npm** (choose one):
+
+```sh
+bun add github:toma/stream-commit
+```
+
 ```sh
 npm install github:toma/stream-commit
 ```
